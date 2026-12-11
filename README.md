@@ -21,48 +21,7 @@ A responsive React application for exploring development technologies and buildi
 - Responsive navigation and layout for desktop and mobile.
 - Loading and error states while technology data is retrieved.
 
-## Run locally
 
-Make sure Node.js and npm are installed.
-
-```bash
-npm install
-npm run dev
-```
-
-Vite prints a local development URL in the terminal.
-
-## Production build
-
-```bash
-npm run build
-npm run preview
-```
-
-## Project structure
-
-```text
-devstack-builder/
-├── public/
-│   ├── banner.svg
-│   ├── data.json
-│   └── logo.svg
-├── src/
-│   ├── components/
-│   │   ├── Footer.tsx
-│   │   ├── Hero.tsx
-│   │   ├── Navbar.tsx
-│   │   ├── StackPanel.tsx
-│   │   └── TechnologyCard.tsx
-│   ├── App.tsx
-│   ├── index.css
-│   ├── main.tsx
-│   └── types.ts
-├── index.html
-├── package.json
-├── tsconfig.json
-└── vite.config.ts
-```
 
 ## React concepts
 

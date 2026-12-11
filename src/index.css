@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Change this one value to re-theme the whole site */
+:root { --brand-gradient: linear-gradient(90deg, #f97316, #ec4899, #8b5cf6); }
+
+@theme { --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif; }
+
+@utility bg-brand { background-image: var(--brand-gradient); }
+@utility text-brand {
+  background-image: var(--brand-gradient);
+  background-clip: text;
+  color: transparent;
+}
+
+html { scroll-behavior: smooth; }
+section[id], footer[id] { scroll-margin-top: 5rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
